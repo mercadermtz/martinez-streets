@@ -137,12 +137,12 @@ test('unknown player ids are a server bug and throw', () => {
 test('crew names drop control and format characters before the length and uniqueness checks', () => {
   const a = acc.register('Ana').playerId;
   const b = acc.register('Beto').playerId;
-  const c = crew(acc.createCrew(a, '‮Los​ Pi\u0007bes‍', red));
+  const c = crew(acc.createCrew(a, '\u202ELos\u200B Pi\u0007bes\u200D', red));
   expect(c.name).toBe('Los Pibes');
-  expect(acc.createCrew(b, 'Los Pi​bes', blue)).toEqual({ error: 'name' }); // same name once cleaned
-  expect(acc.createCrew(b, '​‌\u0001', blue)).toEqual({ error: 'name' }); // nothing left
+  expect(acc.createCrew(b, 'Los Pi\u200Bbes', blue)).toEqual({ error: 'name' }); // same name once cleaned
+  expect(acc.createCrew(b, '\u200B\u200C\u0001', blue)).toEqual({ error: 'name' }); // nothing left
   // 20 visible chars padded with 30 zero-width ones is still 20 chars
-  const d = crew(acc.createCrew(b, `${'y'.repeat(20)}${'​'.repeat(30)}`, blue));
+  const d = crew(acc.createCrew(b, `${'y'.repeat(20)}${'\u200B'.repeat(30)}`, blue));
   expect(d.name).toBe('y'.repeat(20));
 });
 

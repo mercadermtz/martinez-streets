@@ -27,8 +27,7 @@ npm run dev -w server
 npm run dev -w client
 ```
 
-`npm run playtest` builds the client, starts the server on port 2567 and opens a `cloudflared` quick
-tunnel so friends can join over the internet (needs `cloudflared` installed). Ctrl-C stops everything.
+Open the client URL in up to 4 browser tabs to play locally; bots fill the empty seats.
 
 ## Development
 

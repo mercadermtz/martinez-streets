@@ -917,8 +917,8 @@ test('I5: crew:create and crew:join at most 5 per minute (crewError rate); crew:
 });
 
 test('I5: clientIp prefers cf-connecting-ip, then the last x-forwarded-for hop, then the socket ip', () => {
-  expect(clientIp({ headers: { 'cf-connecting-ip': '1.2.3.4', 'x-forwarded-for': '9.9.9.9' }, ip: '127.0.0.1' })).toBe('1.2.3.4');
-  expect(clientIp({ headers: { 'x-forwarded-for': '6.6.6.6, 5.5.5.5' }, ip: '6.6.6.6, 5.5.5.5' })).toBe('5.5.5.5');
+  expect(clientIp({ headers: { 'cf-connecting-ip': '203.0.113.4', 'x-forwarded-for': '198.51.100.9' }, ip: '127.0.0.1' })).toBe('203.0.113.4');
+  expect(clientIp({ headers: { 'x-forwarded-for': '192.0.2.6, 192.0.2.5' }, ip: '192.0.2.6, 192.0.2.5' })).toBe('192.0.2.5');
   expect(clientIp({ headers: {}, ip: '::1' })).toBe('::1');
   expect(clientIp({})).toBe('unknown');
   let t = 0;
