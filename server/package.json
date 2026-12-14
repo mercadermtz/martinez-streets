@@ -1,0 +1,27 @@
+{
+  "name": "@mg/server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "test": "vitest run",
+    "typecheck": "tsc -p . --noEmit"
+  },
+  "dependencies": {
+    "@colyseus/schema": "^3.0.76",
+    "@colyseus/ws-transport": "~0.16.5",
+    "@mg/shared": "*",
+    "colyseus": "~0.16.5",
+    "compression": "^1.8.2",
+    "express": "^4.22.3"
+  },
+  "devDependencies": {
+    "@colyseus/testing": "~0.16.3",
+    "@colyseus/tools": "~0.16.20",
+    "@types/compression": "^1.8.1",
+    "@types/express": "^4.17.25",
+    "@types/node": "^20.19.43"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@mg/tools",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p . --noEmit",
+    "map": "tsx osm/cli.ts",
+    "blocks": "tsx osm/blocks-cli.ts"
+  },
+  "dependencies": {
+    "@mg/shared": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "polygon-clipping": "0.15.7"
+  }
+}

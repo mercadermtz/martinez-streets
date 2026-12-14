@@ -1,0 +1,5 @@
+node_modules
+dist
+tools/osm/cache/*
+!tools/osm/cache/martinez-landuse.json
+server/data/

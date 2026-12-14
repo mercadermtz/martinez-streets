@@ -1,0 +1,22 @@
+{
+  "name": "martinez",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "tools",
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "test": "npm test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "playtest": "bash scripts/playtest.sh"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.3",
+    "vitest": "~3.2.7"
+  },
+  "license": "MIT"
+}

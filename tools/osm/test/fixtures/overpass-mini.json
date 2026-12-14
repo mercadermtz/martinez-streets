@@ -1,0 +1,431 @@
+{
+ "elements": [
+  {
+   "type": "relation",
+   "id": 1000,
+   "tags": {
+    "type": "boundary",
+    "boundary": "administrative",
+    "name": "Martínez"
+   },
+   "members": [
+    {
+     "type": "way",
+     "ref": 1,
+     "role": "outer",
+     "geometry": [
+      {
+       "lat": -34.4918093,
+       "lon": -58.5078202
+      },
+      {
+       "lat": -34.4918093,
+       "lon": -58.5121798
+      }
+     ]
+    },
+    {
+     "type": "way",
+     "ref": 2,
+     "role": "outer",
+     "geometry": [
+      {
+       "lat": -34.4881907,
+       "lon": -58.5121798
+      },
+      {
+       "lat": -34.4881907,
+       "lon": -58.5078202
+      }
+     ]
+    },
+    {
+     "type": "way",
+     "ref": 3,
+     "role": "outer",
+     "geometry": [
+      {
+       "lat": -34.4881907,
+       "lon": -58.5121798
+      },
+      {
+       "lat": -34.4918093,
+       "lon": -58.5121798
+      }
+     ]
+    },
+    {
+     "type": "way",
+     "ref": 4,
+     "role": "outer",
+     "geometry": [
+      {
+       "lat": -34.4881907,
+       "lon": -58.5078202
+      },
+      {
+       "lat": -34.4918093,
+       "lon": -58.5078202
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "node",
+   "id": 1,
+   "lat": -34.4890954,
+   "lon": -58.5110899
+  },
+  {
+   "type": "node",
+   "id": 2,
+   "lat": -34.4890954,
+   "lon": -58.51
+  },
+  {
+   "type": "node",
+   "id": 3,
+   "lat": -34.4890954,
+   "lon": -58.5089101
+  },
+  {
+   "type": "node",
+   "id": 4,
+   "lat": -34.49,
+   "lon": -58.5110899
+  },
+  {
+   "type": "node",
+   "id": 5,
+   "lat": -34.49,
+   "lon": -58.51
+  },
+  {
+   "type": "node",
+   "id": 6,
+   "lat": -34.49,
+   "lon": -58.5089101
+  },
+  {
+   "type": "node",
+   "id": 7,
+   "lat": -34.4909046,
+   "lon": -58.5110899
+  },
+  {
+   "type": "node",
+   "id": 8,
+   "lat": -34.4909046,
+   "lon": -58.51
+  },
+  {
+   "type": "node",
+   "id": 9,
+   "lat": -34.4909046,
+   "lon": -58.5089101
+  },
+  {
+   "type": "way",
+   "id": 101,
+   "nodes": [
+    1,
+    2,
+    3
+   ],
+   "tags": {
+    "highway": "residential"
+   }
+  },
+  {
+   "type": "way",
+   "id": 102,
+   "nodes": [
+    4,
+    5,
+    6
+   ],
+   "tags": {
+    "highway": "residential",
+    "name": "Alvear"
+   }
+  },
+  {
+   "type": "way",
+   "id": 103,
+   "nodes": [
+    7,
+    8,
+    9
+   ],
+   "tags": {
+    "highway": "residential"
+   }
+  },
+  {
+   "type": "way",
+   "id": 104,
+   "nodes": [
+    1,
+    4,
+    7
+   ],
+   "tags": {
+    "highway": "residential",
+    "oneway": "-1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 105,
+   "nodes": [
+    2,
+    5,
+    8
+   ],
+   "tags": {
+    "highway": "residential"
+   }
+  },
+  {
+   "type": "way",
+   "id": 106,
+   "nodes": [
+    3,
+    6,
+    9
+   ],
+   "tags": {
+    "highway": "tertiary"
+   }
+  },
+  {
+   "type": "node",
+   "id": 20,
+   "lat": -34.4915379,
+   "lon": -58.5083652
+  },
+  {
+   "type": "node",
+   "id": 21,
+   "lat": -34.4915379,
+   "lon": -58.5080382
+  },
+  {
+   "type": "way",
+   "id": 110,
+   "nodes": [
+    20,
+    21
+   ],
+   "tags": {
+    "highway": "residential"
+   }
+  },
+  {
+   "type": "node",
+   "id": 30,
+   "lat": -34.4882812,
+   "lon": -58.5120708
+  },
+  {
+   "type": "node",
+   "id": 31,
+   "lat": -34.4882812,
+   "lon": -58.5079292
+  },
+  {
+   "type": "way",
+   "id": 111,
+   "nodes": [
+    30,
+    31
+   ],
+   "tags": {
+    "highway": "motorway"
+   }
+  },
+  {
+   "type": "node",
+   "id": 40,
+   "lat": -34.488824,
+   "lon": -58.5088011
+  },
+  {
+   "type": "node",
+   "id": 41,
+   "lat": -34.488824,
+   "lon": -58.5086921
+  },
+  {
+   "type": "node",
+   "id": 42,
+   "lat": -34.488824,
+   "lon": -58.5085831
+  },
+  {
+   "type": "node",
+   "id": 43,
+   "lat": -34.4890049,
+   "lon": -58.5085831
+  },
+  {
+   "type": "node",
+   "id": 44,
+   "lat": -34.4890049,
+   "lon": -58.5088011
+  },
+  {
+   "type": "way",
+   "id": 120,
+   "nodes": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    40
+   ],
+   "tags": {
+    "building": "yes",
+    "addr:street": "Alvear",
+    "addr:housenumber": "100"
+   }
+  },
+  {
+   "type": "node",
+   "id": 45,
+   "lat": -34.488824,
+   "lon": -58.5114169
+  },
+  {
+   "type": "node",
+   "id": 46,
+   "lat": -34.488824,
+   "lon": -58.5111989
+  },
+  {
+   "type": "node",
+   "id": 47,
+   "lat": -34.4890049,
+   "lon": -58.5111989
+  },
+  {
+   "type": "node",
+   "id": 48,
+   "lat": -34.4890049,
+   "lon": -58.5114169
+  },
+  {
+   "type": "way",
+   "id": 121,
+   "nodes": [
+    45,
+    46,
+    47,
+    48,
+    45
+   ],
+   "tags": {
+    "building": "house",
+    "building:levels": "3"
+   }
+  },
+  {
+   "type": "node",
+   "id": 49,
+   "lat": -34.4927139,
+   "lon": -58.5067303
+  },
+  {
+   "type": "node",
+   "id": 50,
+   "lat": -34.4927139,
+   "lon": -58.5065124
+  },
+  {
+   "type": "node",
+   "id": 51,
+   "lat": -34.4928949,
+   "lon": -58.5065124
+  },
+  {
+   "type": "node",
+   "id": 52,
+   "lat": -34.4928949,
+   "lon": -58.5067303
+  },
+  {
+   "type": "way",
+   "id": 122,
+   "nodes": [
+    49,
+    50,
+    51,
+    52,
+    49
+   ],
+   "tags": {
+    "building": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 60,
+   "lat": -34.4910856,
+   "lon": -58.5116348
+  },
+  {
+   "type": "node",
+   "id": 61,
+   "lat": -34.4910856,
+   "lon": -58.5105449
+  },
+  {
+   "type": "node",
+   "id": 62,
+   "lat": -34.4916284,
+   "lon": -58.5105449
+  },
+  {
+   "type": "node",
+   "id": 63,
+   "lat": -34.4916284,
+   "lon": -58.5116348
+  },
+  {
+   "type": "way",
+   "id": 130,
+   "nodes": [
+    60,
+    61,
+    62,
+    63,
+    60
+   ],
+   "tags": {
+    "leisure": "park"
+   }
+  },
+  {
+   "type": "node",
+   "id": 70,
+   "lat": -34.49,
+   "lon": -58.51,
+   "tags": {
+    "railway": "station",
+    "name": "Martínez"
+   }
+  },
+  {
+   "type": "node",
+   "id": 71,
+   "lat": -34.4884621,
+   "lon": -58.5081472,
+   "tags": {
+    "amenity": "cafe",
+    "name": "Café Test"
+   }
+  }
+ ]
+}
